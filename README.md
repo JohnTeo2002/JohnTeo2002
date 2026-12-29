@@ -9,8 +9,8 @@
 Electrical Engineering & Computer Science @ National University of Singapore  
 AI Engineer Intern · Singapore
 
-[![Website](https://img.shields.io/badge/Website-songee.dev-111827?style=flat-square&logo=vercel&logoColor=white)](https://songee.dev)
-[![Blog](https://img.shields.io/badge/Engineering%20Notes-Blog-334155?style=flat-square&logo=astro&logoColor=white)](https://songee.dev/blog)
+[![Website](https://img.shields.io/badge/Website-songee.dev-111827?style=flat-square&logo=vercel&logoColor=white)]([https://songee.dev](https://songee-dev.vercel.app/))
+[![Blog](https://img.shields.io/badge/Engineering%20Notes-Blog-334155?style=flat-square&logo=astro&logoColor=white)](https://songee-dev.vercel.app/blog)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Teo%20So%20Ngee-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/teosongee/)
 [![GitHub](https://img.shields.io/badge/GitHub-JohnTeo2002-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/JohnTeo2002)
 
