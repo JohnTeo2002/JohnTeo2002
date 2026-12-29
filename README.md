@@ -9,7 +9,7 @@
 Electrical Engineering & Computer Science @ National University of Singapore  
 AI Engineer Intern · Singapore
 
-[![Website](https://img.shields.io/badge/Website-songee.dev-111827?style=flat-square&logo=vercel&logoColor=white)]([https://songee.dev](https://songee-dev.vercel.app/))
+[![Website](https://img.shields.io/badge/Website-songee.dev-111827?style=flat-square&logo=vercel&logoColor=white)](https://songee-dev.vercel.app/)
 [![Blog](https://img.shields.io/badge/Engineering%20Notes-Blog-334155?style=flat-square&logo=astro&logoColor=white)](https://songee-dev.vercel.app/blog)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Teo%20So%20Ngee-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/teosongee/)
 [![GitHub](https://img.shields.io/badge/GitHub-JohnTeo2002-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/JohnTeo2002)
@@ -131,9 +131,9 @@ An early-stage, first-principles systems project. Exploring how processes, socke
 
 ## Writing
 
-I use [songee.dev](https://songee.dev) to document engineering concepts, implementation decisions, and lessons from building software. Writing forces me to explain not only what a system does, but why it behaves that way and where it can fail.
+I use [songee-dev.vercel.app/](https://songee-dev.vercel.app/) to document engineering concepts, implementation decisions, and lessons from building software. Writing forces me to explain not only what a system does, but why it behaves that way and where it can fail.
 
-**[About me](https://songee.dev/about) · [Engineering blog](https://songee.dev/blog) · [LinkedIn](https://www.linkedin.com/in/teosongee/)**
+**[About me](https://songee-dev.vercel.app/about) · [Engineering blog](https://songee-dev.vercel.app/blog) · [LinkedIn](https://www.linkedin.com/in/teosongee/)**
 
 ---
 
